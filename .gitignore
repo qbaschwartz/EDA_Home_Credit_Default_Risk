@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python / virtual env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data – only small samples allowed
+data/*
+!data/README.md
+!data/sample/**
+!data/.gitkeep
+
+data_raw/*
+data_raw/README.md
+data_raw/sample/**
+data_raw/.gitkeep
+
+# IDE / editors
+.vscode/
+.idea/
